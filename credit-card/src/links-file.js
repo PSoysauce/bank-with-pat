@@ -10,6 +10,8 @@ const referralLinks = {
    marriottBoundless: 'https://www.referyourchasecard.com/252x/UI5UEB7BNY',
    capitalOneSavings: 'https://i.capitalone.com/Jg051Vfbx',
    capitalOneChecking: 'https://i.capitalone.com/JNgfi9Pkx',
+   allySavings: 'https://www.ally.com/bank/online-savings-account/',
+   amexSavings: 'https://www.americanexpress.com/en-us/banking/online-savings/high-yield-savings-account/',
    hiltonHonors: 'https://americanexpress.com/en-us/referral/hilton-honors?ref=PATRISmm2H&xl=cp15',
 };
 

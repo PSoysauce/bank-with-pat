@@ -28,6 +28,16 @@ test('switches between credit card and savings recommendations', () => {
     'href',
     'https://i.capitalone.com/JNgfi9Pkx'
   );
+  expect(screen.getByRole('heading', { name: 'Ally High Yield Savings Account' })).toBeInTheDocument();
+  expect(screen.getByRole('link', { name: 'Open Ally savings account' })).toHaveAttribute(
+    'href',
+    'https://www.ally.com/bank/online-savings-account/'
+  );
+  expect(screen.getByRole('heading', { name: 'American Express High Yield Savings Account' })).toBeInTheDocument();
+  expect(screen.getByRole('link', { name: 'Open American Express savings account' })).toHaveAttribute(
+    'href',
+    'https://www.americanexpress.com/en-us/banking/online-savings/high-yield-savings-account/'
+  );
 
   fireEvent.click(screen.getByRole('button', { name: 'Credit cards' }));
 

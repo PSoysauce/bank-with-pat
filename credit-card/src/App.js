@@ -124,6 +124,28 @@ function App() {
                 Open referral link
               </a>
             </article>
+            <article className="account-recommendation">
+              <h3>Ally High Yield Savings Account</h3>
+              <a
+                href={referralLinks.allySavings}
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Open Ally savings account"
+              >
+                Open account
+              </a>
+            </article>
+            <article className="account-recommendation">
+              <h3>American Express High Yield Savings Account</h3>
+              <a
+                href={referralLinks.amexSavings}
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Open American Express savings account"
+              >
+                Open account
+              </a>
+            </article>
           </section>
         )}
 
