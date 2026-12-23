@@ -31,6 +31,7 @@ const CreditCard = () => (
          <img className="card-img-top" src={VentureX} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">Venture X</h5>
+            <p className="annual-fee-banner"><strong>Annual fee:</strong> $395</p>
             <ul className="card-benefits">
                <li>
                   2X Everyday Purchases
@@ -71,6 +72,7 @@ const CreditCard = () => (
          <img className="card-img-top" src={Gold} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">Amex Gold</h5>
+            <p className="annual-fee-banner"><strong>Annual fee:</strong> $325</p>
             <ul className="card-benefits">
                <li>
                   4X Dining
@@ -97,6 +99,7 @@ const CreditCard = () => (
          <img className="card-img-top" src={Plat} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">Amex Platinum</h5>
+            <p className="annual-fee-banner"><strong>Annual fee:</strong> $895</p>
             <ul className="card-benefits">
                <li>
                   5X Flights
@@ -149,6 +152,7 @@ const CreditCard = () => (
          <img className="card-img-top" src={FreedomFlex} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">Freedom Flex</h5>
+            <p className="annual-fee-banner"><strong>Annual fee:</strong> $0</p>
             <ul className="card-benefits">
                <li>
                   5% Cash Back Rotating Quarterly Category
@@ -172,6 +176,7 @@ const CreditCard = () => (
          <img className="card-img-top" src={FreedomUnlim} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">Freedom Unlimited</h5>
+            <p className="annual-fee-banner"><strong>Annual fee:</strong> $0</p>
             <ul className="card-benefits">
                <li>
                   3% Dining & Drugstores
@@ -215,6 +220,7 @@ const CreditCard = () => (
          <img className="card-img-top" src={UnitedExplorer} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">United Explorer</h5>
+            <p className="annual-fee-banner"><strong>Annual fee:</strong> $0 intro year, then $150</p>
             <ul className="card-benefits">
                <li>
                   2X United
@@ -235,6 +241,7 @@ const CreditCard = () => (
          <img className="card-img-top" src={MarriottBonvoy} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">Marriott Bonvoy Boundless</h5>
+            <p className="annual-fee-banner"><strong>Annual fee:</strong> $95</p>
             <ul className="card-benefits">
                <li>
                   3X Marriott Bonvoy
@@ -272,6 +279,7 @@ const CreditCard = () => (
          <img className="card-img-top" src={FidelityVisa} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">Fidelity Visa</h5>
+            <p className="annual-fee-banner"><strong>Annual fee:</strong> $0</p>
             <ul className="card-benefits">
                <li>
                   2% All Purchases (redeem into investment account)
@@ -286,6 +294,7 @@ const CreditCard = () => (
          <img className="card-img-top" src={HiltonHonors} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">Hilton Honors</h5>
+            <p className="annual-fee-banner"><strong>Annual fee:</strong> $0</p>
             <ul className="card-benefits">
                <li>
                   7X Hilton Hotels
