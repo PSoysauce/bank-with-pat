@@ -1,38 +1,94 @@
 .App {
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  background-color: #282c34;
+  color: white;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
 .App-header {
-  background-color: #282c34;
-  min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 1.5rem;
 }
 
-.App-link {
+.App-header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+.recommendation-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.recommendation-switcher button {
+  padding: 0.55rem 1rem;
+  border: 1px solid #8a9099;
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+.recommendation-switcher button:hover {
+  border-color: white;
+}
+
+.recommendation-switcher button[aria-pressed='true'] {
+  border-color: white;
+  background-color: white;
+  color: #282c34;
+}
+
+.recommendation-switcher button:focus-visible {
+  outline: 3px solid #61dafb;
+  outline-offset: 3px;
+}
+
+.App-content {
+  margin: 2rem auto 0;
+}
+
+.account-recommendations {
+  display: grid;
+  max-width: 42rem;
+  margin: 0 auto;
+  gap: 1rem;
+}
+
+.account-recommendations h2 {
+  margin: 0 0 0.5rem;
+}
+
+.account-recommendation,
+.coming-soon {
+  margin: 0;
+  padding: 1.25rem;
+  border: 1px solid #555c67;
+  border-radius: 0.75rem;
+  text-align: left;
+}
+
+.account-recommendation h3 {
+  margin: 0 0 0.75rem;
+}
+
+.account-recommendation a {
   color: #61dafb;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
+.coming-soon {
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .recommendation-switcher button {
+    transition: none;
   }
 }

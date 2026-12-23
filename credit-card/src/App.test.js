@@ -1,8 +1,34 @@
-import { render, screen } from '@testing-library/react';
+import { fireEvent, render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('switches between credit card and savings recommendations', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+
+  expect(screen.getByRole('heading', { name: 'Venture X' })).toBeInTheDocument();
+
+  fireEvent.click(screen.getByRole('button', { name: 'Savings accounts' }));
+
+  expect(screen.getByRole('heading', { name: 'Savings Account Recommendations' })).toBeInTheDocument();
+  expect(screen.queryByRole('heading', { name: 'Venture X' })).not.toBeInTheDocument();
+  expect(screen.getByRole('link', { name: 'Open Capital One Savings Account referral link' })).toHaveAttribute(
+    'href',
+    'https://i.capitalone.com/Jg051Vfbx'
+  );
+  expect(screen.getByRole('link', { name: 'Open Capital One Checking Account referral link' })).toHaveAttribute(
+    'href',
+    'https://i.capitalone.com/JNgfi9Pkx'
+  );
+
+  fireEvent.click(screen.getByRole('button', { name: 'Credit cards' }));
+
+  expect(screen.getByRole('heading', { name: 'Venture X' })).toBeInTheDocument();
+});
+
+test('shows a coming-soon message for stock account recommendations', () => {
+  render(<App />);
+
+  fireEvent.click(screen.getByRole('button', { name: 'Stock accounts' }));
+
+  expect(screen.getByRole('heading', { name: 'Stock Account Recommendations' })).toBeInTheDocument();
+  expect(screen.getByText('Recommendations coming soon.')).toBeInTheDocument();
 });
