@@ -4,9 +4,5 @@ TODO:
 
 [3] Update descriptions of the Cards
 
-[4] Add annual fee banner
-
-[5] Add ecosystem point value section
-
 
 
