@@ -45,7 +45,7 @@ const CreditCard = () => (
       </div>
 
       {/* Bilt MasterCard */}
-      <div className="card w-50 card text-white bg-dark mb-3">
+      {/* <div className="card w-50 card text-white bg-dark mb-3">
          <img className="card-img-top" src={Bilt} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">Bilt MasterCard</h5>
@@ -62,7 +62,7 @@ const CreditCard = () => (
             </p>
             <a href={referralLinks.bilt} className="btn btn-primary">Apply Now</a>
          </div>
-      </div>
+      </div> */}
 
       {/* Amex Gold  */}
       <div className="card w-50 card text-white bg-dark mb-3">
@@ -117,7 +117,7 @@ const CreditCard = () => (
       </div>
 
        {/* Chase Saphire Preferred */}
-       <div className="card w-50 card text-white bg-dark mb-3">
+       {/* <div className="card w-50 card text-white bg-dark mb-3">
          <img className="card-img-top" src={SapphirePref} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">Sapphire Preferred</h5>
@@ -140,7 +140,7 @@ const CreditCard = () => (
             </p>
             <a href={referralLinks.chaseSapphire} className="btn btn-primary">Apply Now</a>
          </div>
-      </div>
+      </div> */}
 
        {/* Chase Freedom Flex*/}
        <div className="card w-50 card text-white bg-dark mb-3">
@@ -161,7 +161,7 @@ const CreditCard = () => (
                   5% Chase Ultimate Rewards Portal
                </li>
             </p>
-            <a href={referralLinks.chaseFreedom} className="btn btn-primary">Apply Now</a>
+            <a href={referralLinks.chaseFreedomFlex} className="btn btn-primary">Apply Now</a>
          </div>
       </div>
 
@@ -181,11 +181,11 @@ const CreditCard = () => (
                   5% Chase Ultimate Rewards Portal
                </li>
             </p>
-            <a href={referralLinks.chaseFreedom} className="btn btn-primary">Apply Now</a>
+            <a href={referralLinks.chaseFreedomUnlimited} className="btn btn-primary">Apply Now</a>
          </div>
       </div>
 
-      <div className="card w-50 card text-white bg-dark mb-3">
+      {/* <div className="card w-50 card text-white bg-dark mb-3">
          <img className="card-img-top" src={SapphireRes} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">Sapphire Reserve</h5>
@@ -205,7 +205,7 @@ const CreditCard = () => (
             </p>
             <a href={referralLinks.chaseSapphire} className="btn btn-primary">Apply Now</a>
          </div>
-      </div> 
+      </div>  */}
 
 
       {/* Chase United Card */}
