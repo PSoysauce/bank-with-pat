@@ -29,7 +29,7 @@ const CreditCard = () => (
          <img className="card-img-top" src={VentureX} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">Venture X</h5>
-            <p className="card-text">
+            <ul className="card-benefits">
                <li>
                   2X Everyday Purchases
                </li>
@@ -39,7 +39,7 @@ const CreditCard = () => (
                <li>
                   10X Cap One Hotels
                </li>
-            </p>
+            </ul>
             <a href={referralLinks.ventureX} className="btn btn-primary">Apply Now</a>
          </div>
       </div>
@@ -49,7 +49,7 @@ const CreditCard = () => (
          <img className="card-img-top" src={Bilt} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">Bilt MasterCard</h5>
-            <p className="card-text">
+            <ul className="card-benefits">
                <li>
                   1X Rent
                </li>
@@ -59,7 +59,7 @@ const CreditCard = () => (
                <li>
                   Rest of Month 3X Dining, 2X Travel, 1X Other
                </li>
-            </p>
+            </ul>
             <a href={referralLinks.bilt} className="btn btn-primary">Apply Now</a>
          </div>
       </div> */}
@@ -69,7 +69,7 @@ const CreditCard = () => (
          <img className="card-img-top" src={Gold} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">Amex Gold</h5>
-            <p className="card-text">
+            <ul className="card-benefits">
                <li>
                   4X Dining
                </li>
@@ -85,7 +85,7 @@ const CreditCard = () => (
                <li>
                   Credits to offset annual fee
                </li>
-            </p>
+            </ul>
             <a href={referralLinks.amexGold} className="btn btn-primary">Apply Now</a>
          </div>
       </div>
@@ -95,7 +95,7 @@ const CreditCard = () => (
          <img className="card-img-top" src={Plat} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">Amex Platinum</h5>
-            <p className="card-text">
+            <ul className="card-benefits">
                <li>
                   5X Flights
                </li>
@@ -111,7 +111,7 @@ const CreditCard = () => (
                <li>
                   Lots of credits to offset annual fee
                </li>
-            </p>
+            </ul>
             <a href={referralLinks.amexPlatinum} className="btn btn-primary">Apply Now</a>
          </div>
       </div>
@@ -121,7 +121,7 @@ const CreditCard = () => (
          <img className="card-img-top" src={SapphirePref} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">Sapphire Preferred</h5>
-            <p className="card-text">
+            <ul className="card-benefits">
                <li>
                   3X Dining
                </li>
@@ -137,7 +137,7 @@ const CreditCard = () => (
                <li>
                   Points Worth 25% when redeemed for travel
                </li>
-            </p>
+            </ul>
             <a href={referralLinks.chaseSapphire} className="btn btn-primary">Apply Now</a>
          </div>
       </div> */}
@@ -147,7 +147,7 @@ const CreditCard = () => (
          <img className="card-img-top" src={FreedomFlex} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">Freedom Flex</h5>
-            <p className="card-text">
+            <ul className="card-benefits">
                <li>
                   5% Cash Back Rotating Quarterly Category
                </li>
@@ -160,7 +160,7 @@ const CreditCard = () => (
                <li>
                   5% Chase Ultimate Rewards Portal
                </li>
-            </p>
+            </ul>
             <a href={referralLinks.chaseFreedomFlex} className="btn btn-primary">Apply Now</a>
          </div>
       </div>
@@ -170,7 +170,7 @@ const CreditCard = () => (
          <img className="card-img-top" src={FreedomUnlim} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">Freedom Unlimited</h5>
-            <p className="card-text">
+            <ul className="card-benefits">
                <li>
                   3% Dining & Drugstores
                </li>
@@ -180,7 +180,7 @@ const CreditCard = () => (
                <li>
                   5% Chase Ultimate Rewards Portal
                </li>
-            </p>
+            </ul>
             <a href={referralLinks.chaseFreedomUnlimited} className="btn btn-primary">Apply Now</a>
          </div>
       </div>
@@ -189,7 +189,7 @@ const CreditCard = () => (
          <img className="card-img-top" src={SapphireRes} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">Sapphire Reserve</h5>
-            <p className="card-text">
+            <ul className="card-benefits">
                <li>
                   3X Dining & Travel
                </li>
@@ -202,7 +202,7 @@ const CreditCard = () => (
                <li>
                   $300 Travel Credit
                </li>
-            </p>
+            </ul>
             <a href={referralLinks.chaseSapphire} className="btn btn-primary">Apply Now</a>
          </div>
       </div>  */}
@@ -213,7 +213,7 @@ const CreditCard = () => (
          <img className="card-img-top" src={UnitedExplorer} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">United Explorer</h5>
-            <p className="card-text">
+            <ul className="card-benefits">
                <li>
                   2X United
                </li>
@@ -223,7 +223,7 @@ const CreditCard = () => (
                <li>
                   Free Checked Bag for you and companion
                </li>
-            </p>
+            </ul>
             <a href={referralLinks.united} className="btn btn-primary">Apply Now</a>
          </div>
       </div>
@@ -233,7 +233,7 @@ const CreditCard = () => (
          <img className="card-img-top" src={MarriottBonvoy} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">Marriott Bonvoy Boundless</h5>
-            <p className="card-text">
+            <ul className="card-benefits">
                <li>
                   3X Marriott Bonvoy
                </li>
@@ -243,7 +243,7 @@ const CreditCard = () => (
                <li>
                   Free Night Stay up to 35,000 points on card anniversary.
                </li>
-            </p>
+            </ul>
             <a href={referralLinks.marriottBoundless} className="btn btn-primary">Apply Now</a>
          </div>
       </div>
@@ -253,14 +253,14 @@ const CreditCard = () => (
          <img className="card-img-top" src={Rise} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">Freedom Rise</h5>
-            <p className="card-text">
+            <ul className="card-benefits">
                <li>
                   1.5% All Purchases
                </li>
                <li>
                   Good first credit card for students
                </li>
-            </p>
+            </ul>
             <a href="https://www.referyourchasecard.com/18N/1X4GFCLXM0" className="btn btn-primary">Apply Now</a>
          </div>
       </div> */}
@@ -270,14 +270,14 @@ const CreditCard = () => (
          <img className="card-img-top" src={Robinhood} alt="Card image cap"></img>
          <div className="card-body">
             <h5 className="card-title">Robinhood Gold Card</h5>
-            <p className="card-text">
+            <ul className="card-benefits">
                <li>
                   3% All Purchases
                </li>
                <li>
                   5% Robinhood Travel
                </li>
-            </p>
+            </ul>
             <a href="https://robinhood.com/creditcard?referral_code=49f2ff55" className="btn btn-primary">Apply Now</a>
          </div>
       </div> */}
