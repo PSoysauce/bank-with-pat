@@ -21,6 +21,7 @@ import Gold from '../../img/amex-gold.png'
 import MarriottBonvoy from '../../img/boundlesscard.avif'
 import './Credit-Card.css'
 import referralLinks from '../../links-file';
+import HiltonHonors from '../../img/hilton-honors.avif'
 
 
 const CreditCard = () => (
@@ -280,7 +281,31 @@ const CreditCard = () => (
          </div>
       </div>
 
-
+     {/* Amex Hilton Honors */}
+     <div className="card w-50 card text-white bg-dark mb-3">
+         <img className="card-img-top" src={HiltonHonors} alt="Card image cap"></img>
+         <div className="card-body">
+            <h5 className="card-title">Hilton Honors</h5>
+            <ul className="card-benefits">
+               <li>
+                  7X Hilton Hotels
+               </li>
+               <li>
+                  5X Dining
+               </li>
+               <li>
+                  5X Groceries
+               </li>
+               <li>
+                  5X Gas
+               </li>
+               <li>
+                  3X Everything Else
+               </li>
+            </ul>
+            <a href={referralLinks.hiltonHonors} className="btn btn-primary">Apply Now</a>
+         </div>
+      </div>
 
    </CreditCardWrapper >
 );
