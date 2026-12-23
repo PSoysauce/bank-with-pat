@@ -74,5 +74,6 @@ test('shows common investment account suggestions', () => {
     'https://www.fidelity.com/investing/brokerage-account'
   );
   expect(investmentTable).toHaveTextContent('Health Savings Account (HSA)');
+  expect(investmentTable).toHaveTextContent('Triple tax advantage');
   expect(investmentTable).toHaveTextContent('Requires HSA-eligible coverage');
 });

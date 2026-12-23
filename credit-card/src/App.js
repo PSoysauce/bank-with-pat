@@ -230,10 +230,10 @@ function App() {
                       +$1,000 catch-up at age 55+.
                     </td>
                     <td>
-                      Contributions may be pre-tax or deductible, investment growth is
-                      tax-free, and withdrawals for qualified medical expenses are tax-free.
-                      Requires HSA-eligible coverage; for 2026, certain Bronze or catastrophic
-                      plans may also qualify.
+                      <strong>Triple tax advantage:</strong> pre-tax or deductible
+                      contributions, tax-free investment growth, and tax-free withdrawals for
+                      qualified medical expenses. Requires HSA-eligible coverage; for 2026,
+                      certain Bronze or catastrophic plans may also qualify.
                     </td>
                   </tr>
                   <tr>
