@@ -4,6 +4,16 @@
     margin-bottom: 10px; /* Added */
 }
 
+.card-body {
+    text-align: center;
+}
+
+.card-body > .btn {
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+}
+
 .card-benefits {
     display: inline-block;
     max-width: 100%;
