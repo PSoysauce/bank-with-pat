@@ -14,6 +14,7 @@ import UnitedExplorer from '../../img/chase_united_explorer_card.png'
 import Bilt from '../../img/WF_Bilt.png'
 import SapphireRes from '../../img/chase_sapphire_reserve.png'
 import Plat from '../../img/amex-plat.png'
+import FidelityVisa from '../../img/fidelity-visa.png'
 import Robinhood from '../../img/robinhood-card.png'
 import Rise from '../../img/rise_card_sel.png'
 import Gold from '../../img/amex-gold.png'
@@ -265,22 +266,21 @@ const CreditCard = () => (
          </div>
       </div> */}
 
-     {/* Robinhood Card
+       {/* Fidelity Visa */}
      <div className="card w-50 card text-white bg-dark mb-3">
-         <img className="card-img-top" src={Robinhood} alt="Card image cap"></img>
+         <img className="card-img-top" src={FidelityVisa} alt="Card image cap"></img>
          <div className="card-body">
-            <h5 className="card-title">Robinhood Gold Card</h5>
+            <h5 className="card-title">Fidelity Visa</h5>
             <ul className="card-benefits">
                <li>
-                  3% All Purchases
-               </li>
-               <li>
-                  5% Robinhood Travel
+                  2% All Purchases (redeem into investment account)
                </li>
             </ul>
-            <a href="https://robinhood.com/creditcard?referral_code=49f2ff55" className="btn btn-primary">Apply Now</a>
+            <a href="https://www.fidelity.com/spend-save/visa-signature-card" className="btn btn-primary">Apply Now</a>
          </div>
-      </div> */}
+      </div>
+
+
 
    </CreditCardWrapper >
 );
