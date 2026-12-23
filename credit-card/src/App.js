@@ -150,39 +150,117 @@ function App() {
         )}
 
         {activeSection === 'investments' && (
-          <section className="account-recommendations" aria-labelledby="investment-heading">
+          <section
+            className="account-recommendations investment-recommendations"
+            aria-labelledby="investment-heading"
+          >
             <h2 id="investment-heading">Investment Account Suggestions</h2>
-            <article className="account-recommendation">
-              <h3>Company 401(k)</h3>
-              <p>
-                A workplace retirement plan funded through payroll. Consider contributing
-                enough to receive the full employer match, if offered; plan fees and vesting
-                rules vary.
-              </p>
-            </article>
-            <article className="account-recommendation">
-              <h3>Roth IRA</h3>
-              <p>
-                An individual retirement account funded with after-tax dollars. Qualified
-                withdrawals in retirement can be tax-free; eligibility and contribution limits
-                apply.
-              </p>
-            </article>
-            <article className="account-recommendation">
-              <h3>Brokerage Account</h3>
-              <p>
-                A flexible taxable account for investing outside retirement accounts. Dividends,
-                interest, and realized gains may be taxable.
-              </p>
-            </article>
-            <article className="account-recommendation">
-              <h3>Health Savings Account (HSA)</h3>
-              <p>
-                Available to people enrolled in an HSA-eligible high-deductible health plan.
-                Contributions and growth can receive tax advantages when used for qualified
-                medical expenses; annual limits apply.
-              </p>
-            </article>
+            <p className="investment-intro">
+              2026 contribution limits are subject to eligibility and plan rules. The 401(k)
+              and 403(b) employee limits apply across those plans.
+            </p>
+            <div
+              className="investment-table-container"
+              role="region"
+              aria-label="Investment account comparison"
+              tabIndex={0}
+            >
+              <table className="investment-table">
+                <caption>Account goals, 2026 contribution limits, and tax and liquidity features</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Account Type</th>
+                    <th scope="col">Primary Goal</th>
+                    <th scope="col">2026 Annual Contribution Limit</th>
+                    <th scope="col">Key Tax &amp; Liquidity Features</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">401(k) / 403(b)</th>
+                    <td>Long-term retirement</td>
+                    <td>
+                      <strong>$24,500</strong>
+                      <br />
+                      +$8,000 catch-up at age 50+; $11,250 at ages 60-63 instead of $8,000.
+                    </td>
+                    <td>
+                      Pre-tax or Roth contributions; employer matching may be available.
+                      Early withdrawals are generally subject to a 10% additional tax before
+                      age 59½, with exceptions.
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Roth / Traditional IRA</th>
+                    <td>Independent retirement</td>
+                    <td>
+                      <strong>$7,500 combined</strong>
+                      <br />
+                      +$1,100 catch-up at age 50+.
+                    </td>
+                    <td>
+                      <strong>Roth:</strong> After-tax contributions; qualified retirement
+                      withdrawals are tax-free, and original contributions can generally be
+                      withdrawn without tax or penalty.
+                      <br />
+                      <strong>Traditional:</strong> Contributions may be deductible; income
+                      limits apply in some cases, especially when covered by a workplace plan.
+                      Withdrawals are generally taxable.
+                      <p>
+                        Fidelity lists $0 account fees and a $0 minimum to open. Online U.S.
+                        stock and ETF trades have $0 commission; other investment expenses may
+                        apply.
+                      </p>
+                      <a
+                        href={referralLinks.fidelityRothIra}
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label="Explore Fidelity Roth IRA"
+                      >
+                        Explore Fidelity Roth IRA
+                      </a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Health Savings Account (HSA)</th>
+                    <td>Healthcare &amp; retirement</td>
+                    <td>
+                      <strong>$4,400</strong> self-only / <strong>$8,750</strong> family
+                      <br />
+                      +$1,000 catch-up at age 55+.
+                    </td>
+                    <td>
+                      Contributions may be pre-tax or deductible, investment growth is
+                      tax-free, and withdrawals for qualified medical expenses are tax-free.
+                      Requires HSA-eligible coverage; for 2026, certain Bronze or catastrophic
+                      plans may also qualify.
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Taxable Brokerage</th>
+                    <td>General wealth &amp; medium-term goals</td>
+                    <td><strong>No limit</strong></td>
+                    <td>
+                      Funded with after-tax dollars; no income caps or early withdrawal
+                      penalties. Dividends and interest may be taxable, and long-term gains
+                      generally receive capital-gains tax rates.
+                      <p>
+                        Fidelity charges $0 to open and $0 commission on online U.S. stock and
+                        ETF trades; fund expenses and other fees may apply.
+                      </p>
+                      <a
+                        href={referralLinks.fidelityBrokerage}
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label="Explore Fidelity brokerage account"
+                      >
+                        Explore Fidelity brokerage account
+                      </a>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </section>
         )}
       </main>

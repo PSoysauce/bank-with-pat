@@ -123,6 +123,63 @@
   gap: 1rem;
 }
 
+.investment-recommendations {
+  max-width: 76rem;
+}
+
+.investment-intro {
+  margin: 0;
+  text-align: center;
+}
+
+.investment-table-container {
+  overflow-x: auto;
+  border: 1px solid #555c67;
+  border-radius: 0.75rem;
+}
+
+.investment-table {
+  width: 100%;
+  min-width: 68rem;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.investment-table caption {
+  padding: 0.75rem 1rem;
+  color: inherit;
+  text-align: left;
+}
+
+.investment-table th,
+.investment-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #555c67;
+  vertical-align: top;
+}
+
+.investment-table thead th {
+  background-color: #343a40;
+}
+
+.investment-table tbody th {
+  min-width: 12rem;
+}
+
+.investment-table p {
+  margin: 0.75rem 0 0;
+}
+
+.investment-table a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  color: #61dafb;
+}
+
+.investment-table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
 .account-recommendations h2 {
   margin: 0 0 0.5rem;
 }

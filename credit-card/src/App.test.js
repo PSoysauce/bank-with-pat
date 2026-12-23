@@ -52,9 +52,27 @@ test('shows common investment account suggestions', () => {
   fireEvent.click(screen.getByRole('button', { name: 'Investment accounts' }));
 
   expect(screen.getByRole('heading', { name: 'Investment Account Suggestions' })).toBeInTheDocument();
-  expect(screen.getByRole('heading', { name: 'Company 401(k)' })).toBeInTheDocument();
-  expect(screen.getByRole('heading', { name: 'Roth IRA' })).toBeInTheDocument();
-  expect(screen.getByRole('heading', { name: 'Brokerage Account' })).toBeInTheDocument();
-  expect(screen.getByRole('heading', { name: 'Health Savings Account (HSA)' })).toBeInTheDocument();
-  expect(screen.getByText(/HSA-eligible high-deductible health plan/)).toBeInTheDocument();
+  const investmentTable = screen.getByRole('table', {
+    name: '',
+  });
+  expect(investmentTable).toHaveTextContent('401(k) / 403(b)');
+  expect(investmentTable).toHaveTextContent('$24,500');
+  expect(investmentTable).toHaveTextContent('$11,250 at ages 60-63');
+  expect(investmentTable).toHaveTextContent('Roth / Traditional IRA');
+  expect(investmentTable).toHaveTextContent('$7,500 combined');
+  expect(investmentTable).toHaveTextContent('$4,400');
+  expect(investmentTable).toHaveTextContent('$8,750');
+  expect(investmentTable).toHaveTextContent('No limit');
+  expect(investmentTable).toHaveTextContent('certain Bronze or catastrophic plans may also qualify');
+  expect(screen.getByText(/\$0 account fees and a \$0 minimum to open/)).toBeInTheDocument();
+  expect(screen.getByRole('link', { name: 'Explore Fidelity Roth IRA' })).toHaveAttribute(
+    'href',
+    'https://www.fidelity.com/retirement/roth-ira'
+  );
+  expect(screen.getByRole('link', { name: 'Explore Fidelity brokerage account' })).toHaveAttribute(
+    'href',
+    'https://www.fidelity.com/investing/brokerage-account'
+  );
+  expect(investmentTable).toHaveTextContent('Health Savings Account (HSA)');
+  expect(investmentTable).toHaveTextContent('Requires HSA-eligible coverage');
 });

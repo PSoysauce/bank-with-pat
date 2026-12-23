@@ -12,6 +12,8 @@ const referralLinks = {
    capitalOneChecking: 'https://i.capitalone.com/JNgfi9Pkx',
    allySavings: 'https://www.ally.com/bank/online-savings-account/',
    amexSavings: 'https://www.americanexpress.com/en-us/banking/online-savings/high-yield-savings-account/',
+   fidelityRothIra: 'https://www.fidelity.com/retirement/roth-ira',
+   fidelityBrokerage: 'https://www.fidelity.com/investing/brokerage-account',
    hiltonHonors: 'https://americanexpress.com/en-us/referral/hilton-honors?ref=PATRISmm2H&xl=cp15',
 };
 
