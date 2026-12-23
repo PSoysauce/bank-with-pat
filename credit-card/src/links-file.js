@@ -1,12 +1,16 @@
 const referralLinks = {
    chaseSapphire: 'https://www.referyourchasecard.com/19q/YHXJ8P1K87',
-   chaseFreedom: 'https://www.referyourchasecard.com/18m/E33AXSQSS0',
+   chaseFreedomUnlimited: 'https://www.referyourchasecard.com/18n/58RWUJVCNR',
+   chaseFreedomFlex: 'https://www.referyourchasecard.com/18n/58RWUJVCNR',
    bilt: 'https://bilt.page/r/0O6Y-OWW8',
-   amexGold: 'https://americanexpress.com/en-us/referral/gold-card?ref=PATRIStLbv&xl=cp01',
+   amexGold: 'https://americanexpress.com/en-us/referral/gold-card?ref=PATRIS846X&xl=cp15',
    amexPlatinum: 'https://card.americanexpress.com/d/platinum-card/',
-   ventureX: 'https://i.capitalone.com/JuDOb7CvF',
-   united: 'https://www.referyourchasecard.com/215R/TFZK1NPZ49',
-   marriottBoundless: 'https://www.referyourchasecard.com/215d/VDLW0BBQ3N',
+   ventureX: 'https://i.capitalone.com/JlwCEmSeU',
+   united: 'https://www.referyourchasecard.com/215a/WS4EJ4QKOD',
+   marriottBoundless: 'https://www.referyourchasecard.com/252x/UI5UEB7BNY',
+   capitalOneSavings: 'https://i.capitalone.com/Jg051Vfbx',
+   capitalOneChecking: 'https://i.capitalone.com/JNgfi9Pkx',
+   hiltonHonors: 'https://americanexpress.com/en-us/referral/hilton-honors?ref=PATRISmm2H&xl=cp15',
 };
 
 export default referralLinks;
