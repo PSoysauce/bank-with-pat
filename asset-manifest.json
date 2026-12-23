@@ -1,8 +1,9 @@
 {
   "files": {
-    "main.css": "/bank-with-pat/static/css/main.ad17f864.css",
-    "main.js": "/bank-with-pat/static/js/main.d23c92f2.js",
+    "main.css": "/bank-with-pat/static/css/main.188062c0.css",
+    "main.js": "/bank-with-pat/static/js/main.53656426.js",
     "static/js/453.9b4847e4.chunk.js": "/bank-with-pat/static/js/453.9b4847e4.chunk.js",
+    "static/media/primevisa.png": "/bank-with-pat/static/media/primevisa.507122b9328069f777df.png",
     "static/media/cap-one-venture-x.png": "/bank-with-pat/static/media/cap-one-venture-x.966c78fb82e107bcf448.png",
     "static/media/amex-gold.png": "/bank-with-pat/static/media/amex-gold.a4bbb7e5fff5fbb8f6bb.png",
     "static/media/amex-plat.png": "/bank-with-pat/static/media/amex-plat.cd8dc85cb7f09dfa7813.png",
@@ -18,12 +19,12 @@
     "static/media/chase_sapphire_reserve.png": "/bank-with-pat/static/media/chase_sapphire_reserve.adf32ccb30aaf6c534ec.png",
     "static/media/hilton-honors.avif": "/bank-with-pat/static/media/hilton-honors.c8ff7c6165381bb718ec.avif",
     "index.html": "/bank-with-pat/index.html",
-    "main.ad17f864.css.map": "/bank-with-pat/static/css/main.ad17f864.css.map",
-    "main.d23c92f2.js.map": "/bank-with-pat/static/js/main.d23c92f2.js.map",
+    "main.188062c0.css.map": "/bank-with-pat/static/css/main.188062c0.css.map",
+    "main.53656426.js.map": "/bank-with-pat/static/js/main.53656426.js.map",
     "453.9b4847e4.chunk.js.map": "/bank-with-pat/static/js/453.9b4847e4.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.ad17f864.css",
-    "static/js/main.d23c92f2.js"
+    "static/css/main.188062c0.css",
+    "static/js/main.53656426.js"
   ]
 }
