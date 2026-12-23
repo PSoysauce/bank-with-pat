@@ -19,6 +19,7 @@ import Rise from '../../img/rise_card_sel.png'
 import Gold from '../../img/amex-gold.png'
 import MarriottBonvoy from '../../img/boundlesscard.avif'
 import './Credit-Card.css'
+import referralLinks from '../../links-file';
 
 
 const CreditCard = () => (
@@ -39,7 +40,7 @@ const CreditCard = () => (
                   10X Cap One Hotels
                </li>
             </p>
-            <a href="https://i.capitalone.com/JuDOb7CvF" className="btn btn-primary">Apply Now</a>
+            <a href={referralLinks.ventureX} className="btn btn-primary">Apply Now</a>
          </div>
       </div>
 
@@ -59,7 +60,7 @@ const CreditCard = () => (
                   Rest of Month 3X Dining, 2X Travel, 1X Other
                </li>
             </p>
-            <a href="https://www.biltrewards.com/card/referral/0O6Y-OWW8" className="btn btn-primary">Apply Now</a>
+            <a href={referralLinks.bilt} className="btn btn-primary">Apply Now</a>
          </div>
       </div>
 
@@ -85,7 +86,7 @@ const CreditCard = () => (
                   Credits to offset annual fee
                </li>
             </p>
-            <a href="https://americanexpress.com/en-us/referral/gold-card?ref=PATRIStLbv&xl=cp01" className="btn btn-primary">Apply Now</a>
+            <a href={referralLinks.amexGold} className="btn btn-primary">Apply Now</a>
          </div>
       </div>
 
@@ -111,7 +112,7 @@ const CreditCard = () => (
                   Lots of credits to offset annual fee
                </li>
             </p>
-            <a href="https://americanexpress.com/en-us/referral/platinum-card?ref=PATRISbDC2&xl=cp01" className="btn btn-primary">Apply Now</a>
+            <a href={referralLinks.amexPlatinum} className="btn btn-primary">Apply Now</a>
          </div>
       </div>
 
@@ -137,7 +138,7 @@ const CreditCard = () => (
                   Points Worth 25% when redeemed for travel
                </li>
             </p>
-            <a href="https://www.referyourchasecard.com/19u/BF4GHY0HOG" className="btn btn-primary">Apply Now</a>
+            <a href={referralLinks.chaseSapphire} className="btn btn-primary">Apply Now</a>
          </div>
       </div>
 
@@ -160,7 +161,7 @@ const CreditCard = () => (
                   5% Chase Ultimate Rewards Portal
                </li>
             </p>
-            <a href="https://www.referyourchasecard.com/18s/58RWUJVCNR" className="btn btn-primary">Apply Now</a>
+            <a href={referralLinks.chaseFreedom} className="btn btn-primary">Apply Now</a>
          </div>
       </div>
 
@@ -180,7 +181,7 @@ const CreditCard = () => (
                   5% Chase Ultimate Rewards Portal
                </li>
             </p>
-            <a href="https://www.referyourchasecard.com/18s/58RWUJVCNR" className="btn btn-primary">Apply Now</a>
+            <a href={referralLinks.chaseFreedom} className="btn btn-primary">Apply Now</a>
          </div>
       </div>
 
@@ -202,7 +203,7 @@ const CreditCard = () => (
                   $300 Travel Credit
                </li>
             </p>
-            <a href="https://www.referyourchasecard.com/19u/BF4GHY0HOG" className="btn btn-primary">Apply Now</a>
+            <a href={referralLinks.chaseSapphire} className="btn btn-primary">Apply Now</a>
          </div>
       </div> 
 
@@ -223,7 +224,7 @@ const CreditCard = () => (
                   Free Checked Bag for you and companion
                </li>
             </p>
-            <a href="https://www.referyourchasecard.com/215d/VDLW0BBQ3N" className="btn btn-primary">Apply Now</a>
+            <a href={referralLinks.united} className="btn btn-primary">Apply Now</a>
          </div>
       </div>
 
@@ -243,7 +244,7 @@ const CreditCard = () => (
                   Free Night Stay up to 35,000 points on card anniversary.
                </li>
             </p>
-            <a href="https://www.referyourchasecard.com/215d/VDLW0BBQ3N" className="btn btn-primary">Apply Now</a>
+            <a href={referralLinks.marriottBoundless} className="btn btn-primary">Apply Now</a>
          </div>
       </div>
 
