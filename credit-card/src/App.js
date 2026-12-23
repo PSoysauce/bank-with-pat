@@ -152,7 +152,37 @@ function App() {
         {activeSection === 'investments' && (
           <section className="account-recommendations" aria-labelledby="investment-heading">
             <h2 id="investment-heading">Investment Account Suggestions</h2>
-            <p className="coming-soon">Suggestions coming soon.</p>
+            <article className="account-recommendation">
+              <h3>Company 401(k)</h3>
+              <p>
+                A workplace retirement plan funded through payroll. Consider contributing
+                enough to receive the full employer match, if offered; plan fees and vesting
+                rules vary.
+              </p>
+            </article>
+            <article className="account-recommendation">
+              <h3>Roth IRA</h3>
+              <p>
+                An individual retirement account funded with after-tax dollars. Qualified
+                withdrawals in retirement can be tax-free; eligibility and contribution limits
+                apply.
+              </p>
+            </article>
+            <article className="account-recommendation">
+              <h3>Brokerage Account</h3>
+              <p>
+                A flexible taxable account for investing outside retirement accounts. Dividends,
+                interest, and realized gains may be taxable.
+              </p>
+            </article>
+            <article className="account-recommendation">
+              <h3>Health Savings Account (HSA)</h3>
+              <p>
+                Available to people enrolled in an HSA-eligible high-deductible health plan.
+                Contributions and growth can receive tax advantages when used for qualified
+                medical expenses; annual limits apply.
+              </p>
+            </article>
           </section>
         )}
       </main>

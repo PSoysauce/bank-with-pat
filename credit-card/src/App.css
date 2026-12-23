@@ -140,6 +140,10 @@
   margin: 0 0 0.75rem;
 }
 
+.account-recommendation p {
+  margin: 0;
+}
+
 .account-recommendation a {
   color: #61dafb;
 }

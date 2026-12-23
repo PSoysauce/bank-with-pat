@@ -46,11 +46,15 @@ test('switches between credit card and savings recommendations', () => {
   expect(screen.getByRole('heading', { name: 'How much are points worth?' })).toBeInTheDocument();
 });
 
-test('shows a coming-soon message for investment account suggestions', () => {
+test('shows common investment account suggestions', () => {
   render(<App />);
 
   fireEvent.click(screen.getByRole('button', { name: 'Investment accounts' }));
 
   expect(screen.getByRole('heading', { name: 'Investment Account Suggestions' })).toBeInTheDocument();
-  expect(screen.getByText('Suggestions coming soon.')).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: 'Company 401(k)' })).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: 'Roth IRA' })).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: 'Brokerage Account' })).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: 'Health Savings Account (HSA)' })).toBeInTheDocument();
+  expect(screen.getByText(/HSA-eligible high-deductible health plan/)).toBeInTheDocument();
 });
