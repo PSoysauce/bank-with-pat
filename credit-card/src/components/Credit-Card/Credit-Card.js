@@ -24,7 +24,7 @@ import referralLinks from '../../links-file';
 
 const CreditCard = () => (
    <CreditCardWrapper>
-      {/* Venture X https://i.capitalone.com/JuDOb7CvF */}
+      {/* Venture X */}
       <div className="card w-50 card text-white bg-dark mb-3">
          <img className="card-img-top" src={VentureX} alt="Card image cap"></img>
          <div className="card-body">
@@ -44,7 +44,7 @@ const CreditCard = () => (
          </div>
       </div>
 
-      {/* Bilt MasterCard https://www.biltrewards.com/card/referral/0O6Y-OWW8 */}
+      {/* Bilt MasterCard */}
       <div className="card w-50 card text-white bg-dark mb-3">
          <img className="card-img-top" src={Bilt} alt="Card image cap"></img>
          <div className="card-body">
@@ -64,7 +64,7 @@ const CreditCard = () => (
          </div>
       </div>
 
-      {/* Amex Gold https://americanexpress.com/en-us/referral/gold-card?ref=PATRIS28GH&XLINK=MYCP */}
+      {/* Amex Gold  */}
       <div className="card w-50 card text-white bg-dark mb-3">
          <img className="card-img-top" src={Gold} alt="Card image cap"></img>
          <div className="card-body">
@@ -90,7 +90,7 @@ const CreditCard = () => (
          </div>
       </div>
 
-      {/* Amex Platinum https://americanexpress.com/en-us/referral/gold-card?ref=PATRIS28GH&XLINK=MYCP */}
+      {/* Amex Platinum */}
       <div className="card w-50 card text-white bg-dark mb-3">
          <img className="card-img-top" src={Plat} alt="Card image cap"></img>
          <div className="card-body">
@@ -116,7 +116,7 @@ const CreditCard = () => (
          </div>
       </div>
 
-       {/* Chase Saphire Preferred https://www.referyourchasecard.com/19n/T7VX6UGIXH */}
+       {/* Chase Saphire Preferred */}
        <div className="card w-50 card text-white bg-dark mb-3">
          <img className="card-img-top" src={SapphirePref} alt="Card image cap"></img>
          <div className="card-body">
@@ -165,7 +165,7 @@ const CreditCard = () => (
          </div>
       </div>
 
-      {/* Chase Freedom Unlimited https://www.referyourchasecard.com/18o/EY4VYPMTD1 */}
+      {/* Chase Freedom Unlimited */}
       <div className="card w-50 card text-white bg-dark mb-3">
          <img className="card-img-top" src={FreedomUnlim} alt="Card image cap"></img>
          <div className="card-body">
@@ -208,7 +208,7 @@ const CreditCard = () => (
       </div> 
 
 
-      {/* Chase United Card https://www.referyourchasecard.com/215u/BBBWMYJY0W */}
+      {/* Chase United Card */}
       <div className="card w-50 card text-white bg-dark mb-3">
          <img className="card-img-top" src={UnitedExplorer} alt="Card image cap"></img>
          <div className="card-body">
@@ -228,7 +228,7 @@ const CreditCard = () => (
          </div>
       </div>
 
-      {/* Chase United Card https://www.referyourchasecard.com/215u/BBBWMYJY0W */}
+      {/* Chase United Card */}
       <div className="card w-50 card text-white bg-dark mb-3">
          <img className="card-img-top" src={MarriottBonvoy} alt="Card image cap"></img>
          <div className="card-body">
