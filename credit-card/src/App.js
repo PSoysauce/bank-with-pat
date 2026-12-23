@@ -7,7 +7,7 @@ function App() {
 
     <div className="App">
       <header className="App-header">
-        <h1 class="display-1">Card Recommendations</h1>
+        <h1 class="display-1">Patrick's Card Recommendations</h1>
         <h1></h1>
         <CreditCard></CreditCard>
       </header>
