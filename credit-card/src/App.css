@@ -55,6 +55,28 @@
   margin: 2rem auto 0;
 }
 
+.rewards-comparison {
+  max-width: 42rem;
+  margin: 0 auto 2rem;
+  padding: 1.25rem;
+  border: 1px solid #555c67;
+  border-radius: 0.75rem;
+  text-align: left;
+}
+
+.rewards-comparison h2 {
+  margin: 0 0 0.75rem;
+  text-align: center;
+}
+
+.rewards-comparison p {
+  margin: 0 0 0.75rem;
+}
+
+.rewards-comparison p:last-child {
+  margin-bottom: 0;
+}
+
 .ecosystem-values {
   max-width: 42rem;
   margin: 0 auto 2rem;

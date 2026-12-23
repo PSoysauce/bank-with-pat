@@ -38,6 +38,24 @@ function App() {
       <main className="App-content">
         {activeSection === 'cards' && (
           <>
+            <section className="rewards-comparison" aria-labelledby="rewards-comparison-heading">
+              <h2 id="rewards-comparison-heading">Cash back vs. points</h2>
+              <p>
+                <strong>Cash back</strong> returns a straightforward percentage of your
+                spending as money or a statement credit, so its value is usually easy to
+                understand.
+              </p>
+              <p>
+                <strong>Points and miles</strong> can be redeemed in different ways, such as
+                travel, cash back, or partner rewards. Their value depends on the program and
+                how you redeem them.
+              </p>
+              <p>
+                A rate like 3X points is not automatically the same as 3% cash back. At
+                1¢ per point, 3X is about 3% in value; at a lower point value, it is worth
+                less.
+              </p>
+            </section>
             <section className="ecosystem-values" aria-labelledby="ecosystem-values-heading">
               <h2 id="ecosystem-values-heading">How much are points worth?</h2>
               <p className="ecosystem-values-intro">

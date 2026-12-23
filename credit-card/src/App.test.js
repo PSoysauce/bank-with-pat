@@ -5,6 +5,7 @@ test('switches between credit card and savings recommendations', () => {
   render(<App />);
 
   expect(screen.getByRole('heading', { name: 'Venture X' })).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: 'Cash back vs. points' })).toBeInTheDocument();
   expect(screen.getByRole('heading', { name: 'How much are points worth?' })).toBeInTheDocument();
   expect(screen.getByText('1.0¢ per point', { exact: true })).toBeInTheDocument();
   expect(screen.getByText(/Cash back: 0\.5¢ per mile/)).toBeInTheDocument();
@@ -17,6 +18,7 @@ test('switches between credit card and savings recommendations', () => {
 
   expect(screen.getByRole('heading', { name: 'Savings Account Recommendations' })).toBeInTheDocument();
   expect(screen.queryByRole('heading', { name: 'Venture X' })).not.toBeInTheDocument();
+  expect(screen.queryByRole('heading', { name: 'Cash back vs. points' })).not.toBeInTheDocument();
   expect(screen.queryByRole('heading', { name: 'How much are points worth?' })).not.toBeInTheDocument();
   expect(screen.getByRole('link', { name: 'Open Capital One Savings Account referral link' })).toHaveAttribute(
     'href',
@@ -30,6 +32,7 @@ test('switches between credit card and savings recommendations', () => {
   fireEvent.click(screen.getByRole('button', { name: 'Credit cards' }));
 
   expect(screen.getByRole('heading', { name: 'Venture X' })).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: 'Cash back vs. points' })).toBeInTheDocument();
   expect(screen.getByRole('heading', { name: 'How much are points worth?' })).toBeInTheDocument();
 });
 
