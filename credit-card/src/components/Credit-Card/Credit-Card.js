@@ -22,6 +22,7 @@ import MarriottBonvoy from '../../img/boundless-cardart.png'
 import './Credit-Card.css'
 import referralLinks from '../../links-file';
 import HiltonHonors from '../../img/hilton-honors.avif'
+import PrimeVisa from '../../img/primevisa.png'
 
 
 const CreditCard = () => (
@@ -307,6 +308,27 @@ const CreditCard = () => (
                </li>
             </ul>
             <a href={referralLinks.hiltonHonors} className="btn btn-primary">Apply Now</a>
+         </div>
+      </div>
+
+      {/* Prime Visa */}
+     <div className="card w-50 card text-white bg-dark mb-3">
+         <img className="card-img-top" src={PrimeVisa} alt="Card image cap"></img>
+         <div className="card-body">
+            <h5 className="card-title">Prime Visa</h5>
+            <p className="annual-fee-banner"><strong>Annual fee:</strong> $0 (need prime membership) </p>
+            <ul className="card-benefits">
+               <li>
+                  Earn 5% back at Amazon.com
+               </li>
+               <li>
+                  2% back at gas stations, restaurants, and on local transit
+               </li>
+               <li>
+                  1% everything else
+               </li>
+            </ul>
+            <a href={referralLinks.primeVisa} className="btn btn-primary">Apply Now</a>
          </div>
       </div>
 

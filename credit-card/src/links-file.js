@@ -15,6 +15,7 @@ const referralLinks = {
    fidelityRothIra: 'https://www.fidelity.com/retirement/roth-ira',
    fidelityBrokerage: 'https://www.fidelity.com/investing/brokerage-account',
    hiltonHonors: 'https://americanexpress.com/en-us/referral/hilton-honors?ref=PATRISmm2H&xl=cp15',
+   primeVisa: 'https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards',
 };
 
 export default referralLinks;
