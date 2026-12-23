@@ -18,7 +18,7 @@ import FidelityVisa from '../../img/fidelity-visa.png'
 import Robinhood from '../../img/robinhood-card.png'
 import Rise from '../../img/rise_card_sel.png'
 import Gold from '../../img/amex-gold.png'
-import MarriottBonvoy from '../../img/boundlesscard.avif'
+import MarriottBonvoy from '../../img/boundless-cardart.png'
 import './Credit-Card.css'
 import referralLinks from '../../links-file';
 import HiltonHonors from '../../img/hilton-honors.avif'
