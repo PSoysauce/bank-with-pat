@@ -52,9 +52,7 @@ test('shows common investment account suggestions', () => {
   fireEvent.click(screen.getByRole('button', { name: 'Investment accounts' }));
 
   expect(screen.getByRole('heading', { name: 'Investment Account Suggestions' })).toBeInTheDocument();
-  const investmentTable = screen.getByRole('table', {
-    name: '',
-  });
+  const investmentTable = screen.getByRole('table');
   expect(investmentTable).toHaveTextContent('401(k) / 403(b)');
   expect(investmentTable).toHaveTextContent('$24,500');
   expect(investmentTable).toHaveTextContent('$11,250 at ages 60-63');
