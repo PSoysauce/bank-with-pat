@@ -36,7 +36,44 @@ function App() {
       </header>
 
       <main className="App-content">
-        {activeSection === 'cards' && <CreditCard />}
+        {activeSection === 'cards' && (
+          <>
+            <section className="ecosystem-values" aria-labelledby="ecosystem-values-heading">
+              <h2 id="ecosystem-values-heading">How much are points worth?</h2>
+              <p className="ecosystem-values-intro">
+                These are common redemption baselines, not guaranteed cash values. Travel
+                partners and award bookings can change a point's value.
+              </p>
+              <div className="ecosystem-value-grid">
+                <article className="ecosystem-value-card">
+                  <h3>Chase Ultimate Rewards</h3>
+                  <p><strong>1.0¢ per point</strong> when redeemed for cash back. Travel and transfer-partner value varies.</p>
+                </article>
+                <article className="ecosystem-value-card">
+                  <h3>Capital One Miles</h3>
+                  <p><strong>1.0¢ per mile</strong> when covering eligible travel purchases. Transfer-partner value varies.</p>
+                </article>
+                <article className="ecosystem-value-card">
+                  <h3>Amex Membership Rewards</h3>
+                  <p><strong>About 1.0¢ per point</strong> for flights booked through Amex Travel; other redemption values vary.</p>
+                </article>
+                <article className="ecosystem-value-card">
+                  <h3>United MileagePlus</h3>
+                  <p><strong>1.2¢ per mile</strong></p>
+                </article>
+                <article className="ecosystem-value-card">
+                  <h3>Marriott Bonvoy</h3>
+                  <p><strong>0.7¢ per point</strong></p>
+                </article>
+                <article className="ecosystem-value-card">
+                  <h3>Hilton Honors</h3>
+                  <p><strong>0.4¢ per point</strong></p>
+                </article>
+              </div>
+            </section>
+            <CreditCard />
+          </>
+        )}
 
         {activeSection === 'savings' && (
           <section className="account-recommendations" aria-labelledby="savings-heading">

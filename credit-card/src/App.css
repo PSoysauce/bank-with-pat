@@ -55,6 +55,45 @@
   margin: 2rem auto 0;
 }
 
+.ecosystem-values {
+  max-width: 42rem;
+  margin: 0 auto 2rem;
+}
+
+.ecosystem-values h2 {
+  margin: 0 0 0.5rem;
+}
+
+.ecosystem-values-intro {
+  margin: 0 auto 1rem;
+}
+
+.ecosystem-value-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 0.75rem;
+}
+
+.ecosystem-value-card {
+  padding: 1rem;
+  border: 1px solid #555c67;
+  border-radius: 0.75rem;
+  text-align: left;
+}
+
+.ecosystem-value-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+}
+
+.ecosystem-value-card p {
+  margin: 0;
+}
+
+.ecosystem-value-card strong {
+  color: #61dafb;
+}
+
 .account-recommendations {
   display: grid;
   max-width: 42rem;

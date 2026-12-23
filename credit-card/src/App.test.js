@@ -5,11 +5,17 @@ test('switches between credit card and savings recommendations', () => {
   render(<App />);
 
   expect(screen.getByRole('heading', { name: 'Venture X' })).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: 'How much are points worth?' })).toBeInTheDocument();
+  expect(screen.getByText('1.0¢ per point', { exact: true })).toBeInTheDocument();
+  expect(screen.getByText('1.2¢ per mile', { exact: true })).toBeInTheDocument();
+  expect(screen.getByText('0.7¢ per point', { exact: true })).toBeInTheDocument();
+  expect(screen.getByText('0.4¢ per point', { exact: true })).toBeInTheDocument();
 
   fireEvent.click(screen.getByRole('button', { name: 'Savings accounts' }));
 
   expect(screen.getByRole('heading', { name: 'Savings Account Recommendations' })).toBeInTheDocument();
   expect(screen.queryByRole('heading', { name: 'Venture X' })).not.toBeInTheDocument();
+  expect(screen.queryByRole('heading', { name: 'How much are points worth?' })).not.toBeInTheDocument();
   expect(screen.getByRole('link', { name: 'Open Capital One Savings Account referral link' })).toHaveAttribute(
     'href',
     'https://i.capitalone.com/Jg051Vfbx'
@@ -22,6 +28,7 @@ test('switches between credit card and savings recommendations', () => {
   fireEvent.click(screen.getByRole('button', { name: 'Credit cards' }));
 
   expect(screen.getByRole('heading', { name: 'Venture X' })).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: 'How much are points worth?' })).toBeInTheDocument();
 });
 
 test('shows a coming-soon message for stock account recommendations', () => {
