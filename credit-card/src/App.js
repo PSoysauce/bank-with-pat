@@ -27,10 +27,10 @@ function App() {
           </button>
           <button
             type="button"
-            aria-pressed={activeSection === 'stocks'}
-            onClick={() => setActiveSection('stocks')}
+            aria-pressed={activeSection === 'investments'}
+            onClick={() => setActiveSection('investments')}
           >
-            Stock accounts
+            Investment accounts
           </button>
         </nav>
       </header>
@@ -127,10 +127,10 @@ function App() {
           </section>
         )}
 
-        {activeSection === 'stocks' && (
-          <section className="account-recommendations" aria-labelledby="stocks-heading">
-            <h2 id="stocks-heading">Stock Account Recommendations</h2>
-            <p className="coming-soon">Recommendations coming soon.</p>
+        {activeSection === 'investments' && (
+          <section className="account-recommendations" aria-labelledby="investment-heading">
+            <h2 id="investment-heading">Investment Account Suggestions</h2>
+            <p className="coming-soon">Suggestions coming soon.</p>
           </section>
         )}
       </main>

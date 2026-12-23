@@ -36,11 +36,11 @@ test('switches between credit card and savings recommendations', () => {
   expect(screen.getByRole('heading', { name: 'How much are points worth?' })).toBeInTheDocument();
 });
 
-test('shows a coming-soon message for stock account recommendations', () => {
+test('shows a coming-soon message for investment account suggestions', () => {
   render(<App />);
 
-  fireEvent.click(screen.getByRole('button', { name: 'Stock accounts' }));
+  fireEvent.click(screen.getByRole('button', { name: 'Investment accounts' }));
 
-  expect(screen.getByRole('heading', { name: 'Stock Account Recommendations' })).toBeInTheDocument();
-  expect(screen.getByText('Recommendations coming soon.')).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: 'Investment Account Suggestions' })).toBeInTheDocument();
+  expect(screen.getByText('Suggestions coming soon.')).toBeInTheDocument();
 });
