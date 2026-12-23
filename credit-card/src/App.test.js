@@ -7,6 +7,8 @@ test('switches between credit card and savings recommendations', () => {
   expect(screen.getByRole('heading', { name: 'Venture X' })).toBeInTheDocument();
   expect(screen.getByRole('heading', { name: 'How much are points worth?' })).toBeInTheDocument();
   expect(screen.getByText('1.0¢ per point', { exact: true })).toBeInTheDocument();
+  expect(screen.getByText(/Cash back: 0\.5¢ per mile/)).toBeInTheDocument();
+  expect(screen.getByText(/Statement credit: 0\.6¢ per point/)).toBeInTheDocument();
   expect(screen.getByText('1.2¢ per mile', { exact: true })).toBeInTheDocument();
   expect(screen.getByText('0.7¢ per point', { exact: true })).toBeInTheDocument();
   expect(screen.getByText('0.4¢ per point', { exact: true })).toBeInTheDocument();

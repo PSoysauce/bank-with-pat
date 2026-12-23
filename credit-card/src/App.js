@@ -51,11 +51,17 @@ function App() {
                 </article>
                 <article className="ecosystem-value-card">
                   <h3>Capital One Miles</h3>
-                  <p><strong>1.0¢ per mile</strong> when covering eligible travel purchases. Transfer-partner value varies.</p>
+                  <p>
+                    <strong>Cash back: 0.5¢ per mile</strong>. Eligible travel purchases are
+                    worth 1.0¢ per mile; transfer-partner value varies.
+                  </p>
                 </article>
                 <article className="ecosystem-value-card">
                   <h3>Amex Membership Rewards</h3>
-                  <p><strong>About 1.0¢ per point</strong> for flights booked through Amex Travel; other redemption values vary.</p>
+                  <p>
+                    <strong>Statement credit: 0.6¢ per point</strong>. Flights booked through
+                    Amex Travel are about 1.0¢ per point; other redemption values vary.
+                  </p>
                 </article>
                 <article className="ecosystem-value-card">
                   <h3>United MileagePlus</h3>
